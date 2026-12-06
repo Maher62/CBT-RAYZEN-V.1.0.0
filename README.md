@@ -55,7 +55,7 @@ Created by **Maher Zen**
 
 ```bash
 # 1. Klon repositori resmi dan pasang dependensi
-git clone <URL_REPOSITORI_RESMI_CBT_RAYZEN>
+git clone <https://github.com/Maher62/CBT-RAYZEN-V.1.0.0.git>
 cd cbt-rayzen
 npm install
 
