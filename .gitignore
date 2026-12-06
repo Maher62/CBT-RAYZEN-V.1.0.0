@@ -1,0 +1,58 @@
+# Dependencies & Build Outputs
+node_modules/
+build/
+dist/
+coverage/
+.vite/
+
+# Environment & Secrets (NEVER commit real secrets)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+
+# Local Databases, Backups, Encryption Keys & Private School Uploads
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite
+data/*.sqlite3
+data/.dapodik_master.key
+data/backups/
+data/elearning_files/
+
+# User-Uploaded School Assets (preserve directory structure via .gitkeep only)
+uploads/*
+!uploads/.gitkeep
+!uploads/logo/
+uploads/logo/*
+!uploads/logo/.gitkeep
+!uploads/favicon/
+uploads/favicon/*
+!uploads/favicon/.gitkeep
+
+# Workspace, Probe Artifacts, Browser Captures & Logs
+.aistudio/
+.playwright-cli/
+public/assets/aistudio/
+logs/
+*.log
+npm-debug.log*
+screenshots/
+videos/
+exports/
+tmp/
+temp/
+*.tmp
+*.bak
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

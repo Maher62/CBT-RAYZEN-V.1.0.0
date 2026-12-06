@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="CBT RAYZEN by ZENPRO for Education">
+  <defs>
+    <linearGradient id="rayzenBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="rayzenAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#rayzenBg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Geometric R + Ray emblem -->
+  <path d="M18 16H35.5C43.2 16 48 20.3 48 27C48 31.8 45.2 35.4 40.6 37L49 48H39.8L32.4 38H26V48H18V16ZM26 23V31.2H34.4C37.9 31.2 39.8 29.6 39.8 27.1C39.8 24.6 37.9 23 34.4 23H26Z" fill="url(#rayzenAccent)"/>
+  <circle cx="48.5" cy="15.5" r="3.5" fill="#22d3ee"/>
+</svg>

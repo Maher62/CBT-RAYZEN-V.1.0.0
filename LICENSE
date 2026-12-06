@@ -1,0 +1,352 @@
+ZENPRO EDUCATION LICENSE
+Version 1.1 (2026)
+
+Product Name      : CBT RAYZEN
+Product Brand     : ZENPRO for Education
+Product Release   : CBT RAYZEN v1.0.0
+Creator           : Maher Zen
+Copyright Holder  : Maher Zen
+Copyright Notice  : © 2026 Maher Zen. All Rights Reserved.
+License Version   : Version 1.1 (2026)
+
+================================================================================
+IMPORTANT NOTICE — CUSTOM PROPRIETARY EDUCATIONAL LICENSE
+================================================================================
+
+This Software ("CBT RAYZEN", developed under the brand "ZENPRO for Education")
+is governed by the ZENPRO Education License Version 1.1 (2026), a CUSTOM
+PROPRIETARY EDUCATIONAL LICENSE.
+
+This License is:
+- NOT an Open Source Initiative (OSI) approved open-source license;
+- NOT the MIT License;
+- NOT the Apache License 2.0;
+- NOT the GNU General Public License (GPL); and
+- NOT a BSD License.
+
+The source code may be made publicly viewable on GitHub or official distribution
+channels for transparency, security auditing, educational inspection, and
+self-hosted installation. Public visibility of the source code does NOT transfer
+copyright ownership and does NOT grant unrestricted commercial, resale, or
+redistribution rights.
+
+SCOPE OF PROPRIETARY RIGHTS & VERSION APPLICABILITY:
+- This ZENPRO Education License applies ONLY to original software components,
+  source code, schemas, documentation, and branding assets owned or controlled
+  by the Copyright Holder (Maher Zen). It does NOT claim ownership over, nor
+  alter the licenses of, third-party open-source packages (see Section 11 and
+  docs/THIRD_PARTY_LICENSES.md).
+- Version 1.1 (2026) governs releases distributed together with this Version 1.1
+  license text. It does not retroactively alter terms validly granted under
+  earlier standalone releases without a lawful basis.
+
+================================================================================
+1. DEFINITIONS
+================================================================================
+
+- "Software" means the original CBT RAYZEN application source code, database
+  schemas, documentation, visual branding, and official release materials owned
+  or controlled by Maher Zen under the ZENPRO for Education brand, excluding
+  separately licensed third-party dependencies.
+- "Copyright Holder" / "Creator" means Maher Zen.
+- "Educational Institution" means a legitimate school, madrasah, vocational
+  school, training institution, university, or non-commercial educational
+  organization operating for educational purposes.
+- "Educational Foundation / Organization" (Yayasan / Organisasi Pendidikan)
+  means a single legal educational foundation or governing educational entity
+  that legitimately manages or operates one or more schools.
+- "Institutional Data" means data created, imported, uploaded, or processed by
+  or for an Educational Institution, including student records, teacher/GTK
+  records, exam questions authored by the school, exam answers, grades, report
+  cards, attendance records, Dapodik data, school profiles, and uploaded files.
+- "Official Distribution" means releases published directly through the official
+  repository or verified release channels authorized by Maher Zen.
+
+================================================================================
+2. OWNERSHIP, COPYRIGHT & ATTRIBUTION
+================================================================================
+
+2.1 Ownership. All title, copyright, and intellectual property rights in the
+    original Software and the brand identities "CBT RAYZEN" and "ZENPRO for
+    Education" remain with Maher Zen.
+
+    © 2026 Maher Zen. All Rights Reserved.
+
+2.2 Mandatory Attribution. In every installation, copy, or internal modification
+    of the Software:
+    (a) You MUST retain all original copyright notices ("© 2026 Maher Zen. All
+        Rights Reserved."), product attribution ("CBT RAYZEN" / "ZENPRO for
+        Education"), and license notices (/LICENSE, /COPYRIGHT).
+    (b) Configuring a School Profile (such as institution name, NPSN, address,
+        logo, favicon, or Dapodik integration) identifies solely the deploying
+        institution and MUST NOT be used to claim authorship or software
+        copyright ownership.
+
+================================================================================
+3. PERMITTED EDUCATIONAL USE
+================================================================================
+
+Subject to compliance with this License, the Copyright Holder grants Educational
+Institutions and Educational Foundations a non-exclusive, revocable,
+non-transferable right to:
+
+(a) Download the Software from an Official Distribution;
+(b) Install and operate the Software on institution-controlled servers or local
+    networks (self-hosted LAN or authorized remote access);
+(c) Use the Software for internal educational examinations, assessments,
+    e-learning, grading, and academic administration;
+(d) Configure institution-specific profiles (school name, NPSN, address, logo,
+    favicon, academic settings, and Dapodik integration); and
+(e) Inspect the source code for security auditing, internal troubleshooting,
+    and technical verification.
+
+================================================================================
+4. INTERNAL MODIFICATION RIGHTS
+================================================================================
+
+4.1 Permitted Internal Modifications. An Educational Institution is permitted
+    to inspect, modify, fix bugs in, and customize the Software source code for
+    its own internal educational needs WITHOUT requesting written permission
+    for each individual change. Examples include:
+    - Customizing report formats, score sheets, or printouts;
+    - Adjusting institutional headers (kop sekolah) and layouts;
+    - Adapting interface displays or internal academic workflows;
+    - Applying local bug fixes or security patches; and
+    - Adding internal adjustments suited to institutional educational workflows.
+
+4.2 Conditions on Internal Modifications. Any internal modification is strictly
+    subject to all of the following conditions:
+    (a) Original creator attribution and copyright notices ("Maher Zen",
+        "ZENPRO for Education", and "© 2026 Maher Zen. All Rights Reserved.")
+        MUST be preserved;
+    (b) Modified versions MUST NOT be marketed or represented as a proprietary
+        product owned by the school or a third party;
+    (c) Modified versions MUST NOT be sold, licensed, or monetized commercially;
+    (d) Modified versions MUST NOT be distributed or published to external third
+        parties without prior express written permission from Maher Zen; and
+    (e) ZENPRO for Education / Maher Zen has NO obligation to provide technical
+        support, maintenance, or compatibility guarantees for internally
+        modified versions of the Software.
+
+================================================================================
+5. INSTALLATION SCOPE FOR SCHOOLS & EDUCATIONAL FOUNDATIONS
+================================================================================
+
+5.1 Multi-Environment Deployment. A single Educational Institution may maintain
+    multiple internal installations of the Software across:
+    - Production server(s);
+    - Backup server(s);
+    - Disaster recovery environment(s);
+    - Staging server(s);
+    - Testing environment(s); and
+    - Internal development environment(s).
+
+5.2 Multi-School Foundation Scope. A single Educational Foundation or governing
+    educational organization may deploy and use the Software across multiple
+    schools legitimately managed or operated under that same foundation or
+    organization, provided that all use remains strictly internal for
+    educational activities.
+
+5.3 Prohibition of Third-Party Commercial SaaS. Neither a school nor a
+    foundation may operate the Software as a commercial Software-as-a-Service
+    (SaaS), paid multi-tenant examination platform, or commercial hosting
+    service for external third-party schools or organizations without a separate
+    written commercial license agreement from Maher Zen.
+
+================================================================================
+6. IT TECHNICIANS, CONSULTANTS & SERVICE PROVIDERS
+================================================================================
+
+An Educational Institution or Educational Foundation may engage internal IT
+staff, independent technicians, consultants, or third-party IT service providers
+solely on the institution's behalf to perform:
+- Installation and server setup;
+- Configuration and network/tunnel setup;
+- Routine maintenance and upgrades;
+- Backup and disaster recovery operations;
+- Troubleshooting and local bug fixes; and
+- Permitted internal customizations under Section 4.
+
+Such technicians, consultants, or service providers act strictly on behalf of
+the institution and acquire NO ownership, resale, sublicensing, white-labeling,
+or external distribution rights in the Software.
+
+================================================================================
+7. BACKUP & INTERNAL COPIES
+================================================================================
+
+Educational Institutions and Educational Foundations may create a reasonable
+number of internal copies of the Software and related system configurations for
+backup, server migration, staging, internal development, and disaster recovery.
+Such internal copies MUST NOT be used for commercial distribution, unauthorized
+repackaging, or public redistribution without prior written permission.
+
+================================================================================
+8. COMMERCIAL RESTRICTIONS & PROHIBITED ACTS
+================================================================================
+
+8.1 Strictly Prohibited Without Written Permission. Unless expressly authorized
+    in writing by Maher Zen under a separate commercial agreement, you MUST NOT:
+    (a) Sell or resell the Software or copies thereof;
+    (b) Sublicense, rent, or lease the Software;
+    (c) White-label or rebrand the Software as your own product or commercial
+        offering;
+    (d) Sell the source code or modified derivatives of the Software;
+    (e) Sell or distribute unofficial installers, bundles, or repackaged builds
+        without authorization;
+    (f) Offer paid SaaS or paid managed-platform access to third-party schools
+        or external organizations; or
+    (g) Claim ownership, authorship, or copyright over CBT RAYZEN or the ZENPRO
+        for Education brand.
+
+8.2 Clarification on Reasonable IT Service Fees. Charging reasonable service
+    fees solely for genuine IT installation, server configuration, technical
+    support, or maintenance performed for an Educational Institution is NOT
+    automatically treated as unauthorized software resale, provided that:
+    - No fee is charged as a purchase price or license fee for ownership of the
+      Software itself;
+    - The Software is not misrepresented as the service provider's own product;
+      and
+    - All other provisions of this License (including attribution, non-resale,
+      and non-redistribution rules) are strictly respected.
+
+================================================================================
+9. SCHOOL DATA, STUDENT DATA & PERSONAL DATA PROTECTION
+================================================================================
+
+9.1 Clear Separation of Ownership.
+    - Copyright in the original Software source code belongs to its respective
+      copyright holders (Maher Zen for original CBT RAYZEN code; respective
+      open-source authors for third-party dependencies).
+    - Institutional Data remains under the control and responsibility of the
+      relevant Educational Institution in accordance with applicable rights and
+      laws.
+    - Maher Zen / ZENPRO for Education does NOT automatically acquire ownership
+      over student data, teacher/GTK data, grades, question banks authored by
+      the school, exam answers, attendance records, or school documents stored
+      on the institution's installation.
+
+9.2 Preservation Upon Termination. Termination of license rights does NOT
+    automatically delete, confiscate, or transfer ownership of Institutional
+    Data. The institution remains entitled to a reasonable opportunity to export
+    and retrieve its own data and backups.
+
+9.3 Personal Data Protection Compliance. Deployment and operation of the
+    Software involving personal data of students, educators, or staff must
+    observe Law No. 27 of 2022 on Personal Data Protection (Undang-Undang Nomor
+    27 Tahun 2022 tentang Pelindungan Data Pribadi / UU PDP) and other relevant
+    Indonesian laws and regulations. Nothing in this License claims that all
+    statutory data protection obligations automatically shift to one party; the
+    legal role and responsibilities of each party (such as data controller or
+    data processor) are determined by actual data processing activities under
+    applicable law.
+
+================================================================================
+10. VOLUNTARY DONATIONS & OPTIONAL SUPPORT
+================================================================================
+
+Any donation or financial contribution to ZENPRO for Education / Maher Zen is
+strictly voluntary and optional. Donations are NOT a prerequisite for permitted
+educational use under this License and do NOT grant commercial resale rights or
+transfer copyright unless governed by a separate signed written agreement.
+
+================================================================================
+11. THIRD-PARTY DEPENDENCIES
+================================================================================
+
+CBT RAYZEN incorporates third-party open-source packages (including packages
+under MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, ISC, MPL-2.0, and CC-BY-4.0
+licenses as documented in docs/THIRD_PARTY_LICENSES.md). Each third-party
+package remains the property of its respective copyright holders and is governed
+solely by its own license terms. Nothing in this ZENPRO Education License
+restricts rights granted under those third-party licenses with respect to those
+separate components.
+
+================================================================================
+12. DISCLAIMER OF WARRANTY
+================================================================================
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+"AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR
+A PARTICULAR PURPOSE, UNINTERRUPTED AVAILABILITY, OR NON-INFRINGEMENT.
+
+Educational Institutions and system administrators remain responsible for
+operating suitable server hardware, performing routine verified backups,
+maintaining network and system security, and validating readiness prior to
+high-stakes examinations.
+
+================================================================================
+13. LIMITATION OF LIABILITY
+================================================================================
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL MAHER ZEN
+OR ZENPRO FOR EDUCATION BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING LOSS OF DATA, EXAMINATION
+DISRUPTION, OR SYSTEM DOWNTIME) ARISING OUT OF OR RELATED TO THE USE OR
+INABILITY TO USE THE SOFTWARE.
+
+Nothing in this License excludes or limits any liability that cannot lawfully
+be excluded or limited under mandatory provisions of applicable law.
+
+================================================================================
+14. TERMINATION & CURE MECHANISM
+================================================================================
+
+14.1 Notice & 30-Day Cure Period. If a user or institution commits a material
+     breach of this License, the Copyright Holder may provide written notice
+     identifying the breach. Where the breach is reasonably curable, the party
+     will be given thirty (30) calendar days from receipt of notice to remedy
+     the breach.
+
+14.2 Termination Upon Uncured Breach. If the material breach is not remedied
+     within the thirty (30) day cure period, the Copyright Holder may terminate
+     the granted rights under this License.
+
+14.3 Serious Breaches. For serious, willful, or ongoing unauthorized commercial
+     exploitation (such as unauthorized commercial resale, deliberate removal
+     of copyright attribution for commercial white-labeling, or unauthorized
+     paid third-party SaaS operation), the Copyright Holder may suspend or
+     terminate rights immediately upon written notice where permitted by law.
+
+14.4 Effect of Termination & Data Export. Upon termination, the party must cease
+     operating and distributing the Software. Termination does NOT forfeit
+     Institutional Data; the institution shall be afforded a reasonable period
+     to export its own Institutional Data and backups. Rights to separately
+     licensed third-party components continue to be governed by their own
+     respective licenses.
+
+================================================================================
+15. GOVERNING LAW & DISPUTE RESOLUTION
+================================================================================
+
+This License shall be interpreted and governed in accordance with the laws of
+the Republic of Indonesia, with due regard to mandatory provisions of applicable
+law.
+
+In the event of any dispute or disagreement arising from this License, the
+parties shall first prioritize amicable settlement through good-faith
+deliberation (musyawarah untuk mufakat). If not resolved amicably within a
+reasonable period, the parties may pursue mediation or other lawful dispute
+resolution mechanisms available under Indonesian law.
+
+================================================================================
+16. LEGAL REVIEW NOTICE
+================================================================================
+
+NOTICE: This License Version 1.1 (2026) has been prepared as an educational
+software licensing policy and has NOT been formally reviewed, endorsed, or
+certified by independent legal counsel. Before relying on this text for formal
+commercial agreements or legal enforcement, obtaining review by qualified legal
+counsel is recommended.
+
+================================================================================
+17. OFFICIAL CONTACT FOR LICENSING & INQUIRIES
+================================================================================
+
+For official inquiries regarding CBT RAYZEN, institutional collaboration,
+technical questions, or written commercial licensing permissions, contact:
+
+  Brand            : ZENPRO for Education
+  Creator          : Maher Zen
+  Official WhatsApp: 0895327630045 (https://wa.me/62895327630045)

@@ -1,0 +1,55 @@
+COPYRIGHT NOTICE
+
+Product Name      : CBT RAYZEN
+Product Brand     : ZENPRO for Education
+Product Category  : Professional Computer Based Test Platform
+Product Release   : CBT RAYZEN v1.0.0 (Internal Application Engine v9.3.0)
+License           : ZENPRO Education License — Version 1.1 (2026)
+Creator           : Maher Zen
+Copyright Holder  : Maher Zen
+
+© 2026 Maher Zen. All Rights Reserved.
+
+--------------------------------------------------------------------------------
+1. OWNERSHIP OF ORIGINAL SOFTWARE COMPONENTS
+--------------------------------------------------------------------------------
+Original source code, database schemas, documentation, interface designs, and
+brand assets of CBT RAYZEN ("ZENPRO for Education") are owned or controlled by
+Maher Zen. All rights not expressly granted under the ZENPRO Education License
+Version 1.1 (see /LICENSE and /docs/ZENPRO_EDUCATION_LICENSE.md) are reserved
+by the Copyright Holder.
+
+This copyright claim applies solely to original components created, owned, or
+controlled by Maher Zen and does NOT assert exclusive copyright over separately
+licensed third-party dependencies.
+
+--------------------------------------------------------------------------------
+2. SEPARATION OF INSTITUTIONAL PROFILE & SCHOOL DATA
+--------------------------------------------------------------------------------
+Any school or foundation profile configured inside a local installation (such as
+school name, NPSN, address, logo, favicon, or Dapodik settings) identifies
+solely the deploying educational institution and does not represent software
+authorship or copyright ownership.
+
+Institutional data (including student records, GTK/teacher records, question
+banks authored by the school, exam answers, grades, attendance records, and
+uploaded documents) remains under the control and responsibility of the
+relevant educational institution in accordance with applicable law, including
+UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP).
+
+--------------------------------------------------------------------------------
+3. THIRD-PARTY OPEN-SOURCE SOFTWARE NOTICE
+--------------------------------------------------------------------------------
+CBT RAYZEN incorporates third-party open-source software packages (including
+components licensed under MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, ISC,
+MPL-2.0, and CC-BY-4.0). All third-party packages remain the property of their
+respective authors and copyright holders and are governed strictly by their own
+licenses. See /docs/THIRD_PARTY_LICENSES.md for the verified dependency license
+inventory.
+
+--------------------------------------------------------------------------------
+4. OFFICIAL CONTACT
+--------------------------------------------------------------------------------
+Brand             : ZENPRO for Education
+Copyright Holder  : Maher Zen
+Official WhatsApp : 0895327630045 (https://wa.me/62895327630045)

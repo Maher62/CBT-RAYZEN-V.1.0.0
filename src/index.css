@@ -1,0 +1,290 @@
+@import "tailwindcss";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ==========================================================================
+   CBT RAYZEN — ZENPRO for Education
+   Three-Mode Theme Token Architecture: LIGHT | DIM | DARK
+   ========================================================================== */
+
+:root,
+html[data-theme="light"] {
+  --rz-canvas: #f8fafc;
+  --rz-surface: #ffffff;
+  --rz-surface-subtle: #f8fafc;
+  --rz-surface-muted: #f1f5f9;
+  --rz-surface-hover: #e2e8f0;
+  --rz-border: #e2e8f0;
+  --rz-border-subtle: #f1f5f9;
+  --rz-border-strong: #cbd5e1;
+  --rz-text-primary: #0f172a;
+  --rz-text-secondary: #334155;
+  --rz-text-muted: #64748b;
+  --rz-text-faint: #94a3b8;
+  --rz-input-bg: #ffffff;
+  --rz-input-border: #cbd5e1;
+  --rz-header-bg: rgba(255, 255, 255, 0.95);
+  --rz-sidebar-bg: #0f172a;
+  --rz-sidebar-border: #1e293b;
+}
+
+/* DIM MODE — Soft Neutral Slate-Gray (comfortable low-glare reading) */
+html[data-theme="dim"] {
+  --rz-canvas: #22272e;
+  --rz-surface: #2d333b;
+  --rz-surface-subtle: #262c34;
+  --rz-surface-muted: #343b46;
+  --rz-surface-hover: #3d4552;
+  --rz-border: #444c56;
+  --rz-border-subtle: #373e47;
+  --rz-border-strong: #545d68;
+  --rz-text-primary: #e6edf3;
+  --rz-text-secondary: #c2ccd6;
+  --rz-text-muted: #93a1b1;
+  --rz-text-faint: #768390;
+  --rz-input-bg: #22272e;
+  --rz-input-border: #444c56;
+  --rz-header-bg: rgba(45, 51, 59, 0.94);
+  --rz-sidebar-bg: #1c2128;
+  --rz-sidebar-border: #373e47;
+}
+
+/* DARK MODE — Professional Charcoal / Obsidian */
+html[data-theme="dark"] {
+  --rz-canvas: #0d1117;
+  --rz-surface: #161b22;
+  --rz-surface-subtle: #11161d;
+  --rz-surface-muted: #1f2630;
+  --rz-surface-hover: #28303d;
+  --rz-border: #30363d;
+  --rz-border-subtle: #21262d;
+  --rz-border-strong: #484f58;
+  --rz-text-primary: #f0f6fc;
+  --rz-text-secondary: #c9d1d9;
+  --rz-text-muted: #8b949e;
+  --rz-text-faint: #6e7681;
+  --rz-input-bg: #0d1117;
+  --rz-input-border: #30363d;
+  --rz-header-bg: rgba(22, 27, 34, 0.94);
+  --rz-sidebar-bg: #090c10;
+  --rz-sidebar-border: #21262d;
+}
+
+body {
+  background-color: var(--rz-canvas);
+  color: var(--rz-text-primary);
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+/* ==========================================================================
+   Semantic Surface Adaptation for DIM and DARK Modes
+   - Preserves LIGHT mode untouched
+   - Preserves solid CTA buttons (bg-blue-600, bg-emerald-600, text-white, etc.)
+   - Excludes .print-surface and @media print so print outputs stay white paper
+   ========================================================================== */
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.bg-\[\#F8FAFC\]):not(.print-surface):not(.print-surface *) {
+  background-color: var(--rz-canvas);
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.bg-white, .bg-white\/95, .bg-white\/90, .bg-white\/80):not(.print-surface):not(.print-surface *) {
+  background-color: var(--rz-surface);
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.bg-slate-50, .bg-slate-50\/50, .bg-slate-50\/60, .bg-slate-50\/70, .bg-slate-50\/80):not(.print-surface):not(.print-surface *) {
+  background-color: var(--rz-surface-subtle);
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.bg-slate-100, .bg-slate-100\/70, .bg-slate-100\/80, .bg-slate-200):not(.print-surface):not(.print-surface *) {
+  background-color: var(--rz-surface-muted);
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.hover\:bg-slate-50, .hover\:bg-slate-50\/50, .hover\:bg-slate-50\/70, .hover\:bg-slate-50\/80, .hover\:bg-slate-100, .hover\:bg-slate-200, .hover\:bg-slate-200\/60):not(.print-surface):not(.print-surface *):hover {
+  background-color: var(--rz-surface-hover);
+}
+
+/* Borders & Dividers */
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.border-slate-200, .border-slate-200\/80, .border-slate-200\/60):not(.print-surface):not(.print-surface *) {
+  border-color: var(--rz-border);
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.border-slate-100, .border-slate-100\/80):not(.print-surface):not(.print-surface *) {
+  border-color: var(--rz-border-subtle);
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.border-slate-300):not(.print-surface):not(.print-surface *) {
+  border-color: var(--rz-border-strong);
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.divide-slate-100, .divide-slate-200, .divide-slate-200\/70, .divide-gray-100, .divide-gray-200):not(.print-surface):not(.print-surface *) > * {
+  border-color: var(--rz-border-subtle);
+}
+
+/* Typography Hierarchy */
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.text-slate-900, .text-slate-950):not(.print-surface):not(.print-surface *) {
+  color: var(--rz-text-primary);
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.text-slate-800, .text-slate-700):not(.print-surface):not(.print-surface *) {
+  color: var(--rz-text-secondary);
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.text-slate-600, .text-slate-500):not(.print-surface):not(.print-surface *) {
+  color: var(--rz-text-muted);
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.text-slate-400):not(.print-surface):not(.print-surface *) {
+  color: var(--rz-text-faint);
+}
+
+/* Form Controls: inputs, selects, textareas */
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(input:not([type="checkbox"]):not([type="radio"]), select, textarea):not(.print-surface):not(.print-surface *):not(.rz-login-input) {
+  background-color: var(--rz-input-bg);
+  color: var(--rz-text-primary);
+  border-color: var(--rz-input-border);
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(input, textarea)::placeholder {
+  color: var(--rz-text-faint);
+}
+
+/* Tinted Callout & Badge Surfaces for Comfortable Contrast on DIM/DARK */
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.bg-blue-50, .bg-blue-50\/40, .bg-blue-50\/50, .bg-blue-50\/70, .bg-blue-50\/80, .bg-blue-100, .bg-blue-100\/70, .bg-blue-100\/80):not(.print-surface):not(.print-surface *) {
+  background-color: rgba(37, 99, 235, 0.22);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.hover\:bg-blue-50, .hover\:bg-blue-100):not(.print-surface):not(.print-surface *):hover {
+  background-color: rgba(37, 99, 235, 0.3);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.border-blue-100, .border-blue-200):not(.print-surface):not(.print-surface *) {
+  border-color: rgba(59, 130, 246, 0.36);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.text-blue-600, .text-blue-700, .text-blue-800, .text-blue-900, .text-blue-950):not(.print-surface):not(.print-surface *) {
+  color: #93c5fd;
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.bg-sky-50, .bg-sky-50\/80, .bg-sky-100, .bg-cyan-50, .bg-cyan-50\/20, .bg-cyan-50\/50, .bg-cyan-50\/80, .bg-cyan-100, .bg-cyan-100\/60):not(.print-surface):not(.print-surface *) {
+  background-color: rgba(14, 165, 233, 0.22);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.hover\:bg-cyan-50, .hover\:bg-cyan-100):not(.print-surface):not(.print-surface *):hover {
+  background-color: rgba(14, 165, 233, 0.3);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.border-sky-100, .border-sky-200, .border-cyan-100, .border-cyan-200):not(.print-surface):not(.print-surface *) {
+  border-color: rgba(56, 189, 248, 0.36);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.text-sky-600, .text-sky-700, .text-sky-800, .text-cyan-600, .text-cyan-700, .text-cyan-800, .text-cyan-900):not(.print-surface):not(.print-surface *) {
+  color: #7dd3fc;
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.bg-emerald-50, .bg-emerald-50\/20, .bg-emerald-50\/40, .bg-emerald-50\/50, .bg-emerald-50\/60, .bg-emerald-50\/70, .bg-emerald-50\/80, .bg-emerald-100, .bg-emerald-100\/70, .bg-emerald-100\/80, .bg-teal-50, .bg-teal-100, .bg-green-50, .bg-green-100):not(.print-surface):not(.print-surface *) {
+  background-color: rgba(16, 185, 129, 0.2);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.hover\:bg-emerald-100, .hover\:bg-emerald-100\/70):not(.print-surface):not(.print-surface *):hover {
+  background-color: rgba(16, 185, 129, 0.28);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.border-emerald-100, .border-emerald-200, .border-teal-100, .border-teal-200, .border-green-100, .border-green-200):not(.print-surface):not(.print-surface *) {
+  border-color: rgba(52, 211, 153, 0.36);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.text-emerald-600, .text-emerald-700, .text-emerald-800, .text-emerald-900, .text-teal-700, .text-green-700, .text-green-800):not(.print-surface):not(.print-surface *) {
+  color: #6ee7b7;
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.bg-amber-50, .bg-amber-50\/50, .bg-amber-50\/60, .bg-amber-50\/70, .bg-amber-50\/80, .bg-amber-100, .bg-amber-100\/70, .bg-yellow-50, .bg-yellow-100, .bg-orange-50, .bg-orange-100):not(.print-surface):not(.print-surface *) {
+  background-color: rgba(245, 158, 11, 0.2);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.hover\:bg-amber-50, .hover\:bg-amber-100):not(.print-surface):not(.print-surface *):hover {
+  background-color: rgba(245, 158, 11, 0.28);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.border-amber-100, .border-amber-200, .border-yellow-200, .border-orange-200):not(.print-surface):not(.print-surface *) {
+  border-color: rgba(251, 191, 36, 0.38);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.text-amber-600, .text-amber-700, .text-amber-800, .text-amber-900, .text-yellow-700, .text-orange-700):not(.print-surface):not(.print-surface *) {
+  color: #fcd34d;
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.bg-rose-50, .bg-rose-50\/20, .bg-rose-50\/40, .bg-rose-50\/50, .bg-rose-50\/60, .bg-rose-50\/70, .bg-rose-50\/80, .bg-rose-100, .bg-rose-100\/70, .bg-red-50, .bg-red-50\/30, .bg-red-100):not(.print-surface):not(.print-surface *) {
+  background-color: rgba(244, 63, 94, 0.2);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.hover\:bg-rose-50, .hover\:bg-rose-100):not(.print-surface):not(.print-surface *):hover {
+  background-color: rgba(244, 63, 94, 0.28);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.border-rose-100, .border-rose-200, .border-red-100, .border-red-200):not(.print-surface):not(.print-surface *) {
+  border-color: rgba(251, 113, 133, 0.38);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.text-rose-600, .text-rose-700, .text-rose-800, .text-rose-900, .text-red-600, .text-red-700, .text-red-800):not(.print-surface):not(.print-surface *) {
+  color: #fda4af;
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.bg-indigo-50, .bg-indigo-50\/40, .bg-indigo-50\/60, .bg-indigo-100, .bg-indigo-100\/70):not(.print-surface):not(.print-surface *) {
+  background-color: rgba(99, 102, 241, 0.22);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.hover\:bg-indigo-100):not(.print-surface):not(.print-surface *):hover {
+  background-color: rgba(99, 102, 241, 0.3);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.border-indigo-100, .border-indigo-200):not(.print-surface):not(.print-surface *) {
+  border-color: rgba(129, 140, 248, 0.38);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.text-indigo-600, .text-indigo-700, .text-indigo-800, .text-indigo-900, .text-indigo-950):not(.print-surface):not(.print-surface *) {
+  color: #a5b4fc;
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.bg-purple-50, .bg-purple-100, .bg-violet-50, .bg-violet-100):not(.print-surface):not(.print-surface *) {
+  background-color: rgba(139, 92, 246, 0.22);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.border-purple-100, .border-purple-200, .border-violet-100, .border-violet-200):not(.print-surface):not(.print-surface *) {
+  border-color: rgba(167, 139, 250, 0.38);
+}
+:where(html[data-theme="dim"], html[data-theme="dark"]) :is(.text-purple-600, .text-purple-700, .text-violet-600, .text-violet-700, .text-purple-800):not(.print-surface):not(.print-surface *) {
+  color: #c4b5fd;
+}
+
+/* ==========================================================================
+   CBT Question & E-Learning Rich HTML Content Readability (LIGHT / DIM / DARK)
+   Ensures tables, formulas, inline spans, and transparent diagrams stay legible
+   ========================================================================== */
+
+.rz-question-content {
+  line-height: 1.65;
+  overflow-wrap: break-word;
+}
+
+.rz-question-content table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0.75rem 0;
+}
+
+.rz-question-content th,
+.rz-question-content td {
+  border: 1px solid var(--rz-border-strong);
+  padding: 0.45rem 0.65rem;
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) .rz-question-content {
+  color: var(--rz-text-primary);
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) .rz-question-content [style*="color: rgb(0, 0, 0)"],
+:where(html[data-theme="dim"], html[data-theme="dark"]) .rz-question-content [style*="color:#000"],
+:where(html[data-theme="dim"], html[data-theme="dark"]) .rz-question-content [style*="color: #000"],
+:where(html[data-theme="dim"], html[data-theme="dark"]) .rz-question-content [style*="color: black"] {
+  color: var(--rz-text-primary) !important;
+}
+
+:where(html[data-theme="dim"], html[data-theme="dark"]) .rz-question-content img {
+  background-color: #ffffff;
+  border-radius: 0.5rem;
+  padding: 0.25rem;
+}
+
+/* Print protection: always clean white paper with high-contrast dark ink */
+.print-surface {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+@media print {
+  html,
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+}

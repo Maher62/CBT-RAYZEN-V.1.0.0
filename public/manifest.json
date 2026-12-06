@@ -1,0 +1,18 @@
+{
+  "name": "CBT RAYZEN — by ZENPRO for Education",
+  "short_name": "CBT RAYZEN",
+  "description": "Professional Computer Based Test & Integrated E-Learning Platform by ZENPRO for Education. Created by Maher Zen.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1d4ed8",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
