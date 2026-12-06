@@ -49,9 +49,9 @@ Repositori **CBT RAYZEN** berasal dari pengembangan dan operasional nyata di lin
 ## 3. Verifikasi Pemindaian Akhir (*Zero-Leak Scan*)
 
 Pemindaian teks lintas seluruh kode sumber produksi (`src/`, `server/` non-test, `scripts/`) dan seluruh panduan dokumentasi aktif (`*.md`, `docs/*.md`) setelah sanitasi mengonfirmasi **0 kemunculan** untuk pola sensitif berikut:
-- `192.168.1.55`, `192.168.1.98`, `192.168.1.100`
-- `ANISAH DIANAH`, `Syahroni`
-- `tka.skalian.my.id`, `skalian`, `smkalihsan`, `8971234`
+- `192.168.1.66`, `192.168.1.98`, `192.168.1.100`
+- `RENISAH DIYANAH`, `Syahroni`
+- `skalian.my.id`, `skalian`, `smkalihsan`, `8971234`
 - `AdminTKA2026!`, `Operator2026!`, `Guru2026!`, `Pengawas2026!`, `Siswa2026!`
 - Referensi aktif menu yang telah dihapus (`Promosi & Kontak ZENPRO` di `README.md`)
 
